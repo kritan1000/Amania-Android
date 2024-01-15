@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "417750226529",
+    "firebase_url": "https://amaniaapp-default-rtdb.firebaseio.com",
+    "project_id": "amaniaapp",
+    "storage_bucket": "amaniaapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417750226529:android:9c1c3d44819008c9267c20",
+        "android_client_info": {
+          "package_name": "com.example.amania"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "417750226529-jon383u72mnbeq199r1lkeobfv0fmfh1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNdY8xnQDdeNb4i-4iGSKC8d8kLIXhgkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "417750226529-jon383u72mnbeq199r1lkeobfv0fmfh1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
